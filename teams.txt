@@ -1,0 +1,32 @@
+Argentina,95
+Brazil,94
+France,96
+Germany,91
+Spain,93
+Portugal,92
+England,94
+Netherlands,91
+Belgium,89
+Croatia,88
+Italy,90
+Uruguay,89
+Japan,85
+South Korea,82
+Mexico,84
+USA,83
+Canada,80
+Morocco,87
+Senegal,85
+Ghana,78
+Egypt,81
+Australia,82
+Iran,80
+Saudi Arabia,76
+Denmark,88
+Switzerland,87
+Poland,84
+Serbia,85
+Wales,80
+Sweden,83
+Norway,86
+Colombia,88

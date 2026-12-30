@@ -1,0 +1,609 @@
+Argentina
+Juan Musso,GK,1
+Geronimo Rulli,GK,12
+Marcos Senesi,DEF,2
+Nicolas Tagliafico,DEF,3
+Gonzalo Montiel,DEF,4
+Lisandro Martinez,DEF,6
+Cristian Romero,DEF,13
+Nicolas Otamendi,DEF,19
+Leandro Paredes,MID,5
+Rodrigo De Paul,MID,7
+Valentin Barco,MID,8
+Giovani Lo Celso,MID,11
+Exequiel Palacios,MID,14
+Alexis Mac Allister,MID,20
+Julian Alvarez,ATT,9
+Lionel Messi,ATT,10
+Lautaro Martinez,ATT,22
+Nicolas Paz,ATT,18
+Brazil
+Alisson Becker,GK,1
+Ederson,GK,23
+Weverton,GK,12
+Gabriel Magalhaes,DEF,4
+Marquinhos,DEF,2
+Danilo,DEF,13
+Eder Militao,DEF,3
+Alex Sandro,DEF,6
+Bremer,DEF,14
+Casemiro,MID,5
+Bruno Guimaraes,MID,8
+Lucas Paqueta,MID,11
+Andrey Santos,MID,18
+Joao Gomes,MID,15
+Vinicius Junior,ATT,7
+Rodrygo,ATT,10
+Raphinha,ATT,11
+Endrick,ATT,9
+France
+Brice Samba,GK,1
+Mike Maignan,GK,16
+Lucas Chevalier,GK,23
+Malo Gusto,DEF,2
+Lucas Digne,DEF,3
+Dayot Upamecano,DEF,4
+Jules Kounde,DEF,5
+William Saliba,DEF,17
+Theo Hernandez,DEF,22
+Manu Kone,MID,6
+Aurelien Tchouameni,MID,8
+Adrien Rabiot,MID,14
+Eduardo Camavinga,MID,18
+Warren Zaire-Emery,MID,20
+Ousmane Dembele,ATT,7
+Kylian Mbappe,ATT,10
+Michael Olise,ATT,11
+Marcus Thuram,ATT,9
+Germany
+Manuel Neuer,GK,1
+Oliver Baumann,GK,12
+Alexander Nubel,GK,22
+Joshua Kimmich,DEF,6
+Antonio Rudiger,DEF,2
+Jonathan Tah,DEF,4
+Nico Schlotterbeck,DEF,15
+Waldemar Anton,DEF,3
+David Raum,DEF,22
+Jamal Musiala,MID,10
+Florian Wirtz,MID,17
+Leon Goretzka,MID,8
+Aleksandar Pavlovic,MID,5
+Angelo Stiller,MID,16
+Felix Nmecha,MID,18
+Kai Havertz,ATT,7
+Leroy Sane,ATT,19
+Deniz Undav,ATT,13
+Portugal
+Diogo Costa,GK,1
+Jose Sa,GK,12
+Rui Silva,GK,22
+Ruben Dias,DEF,3
+Nelson Semedo,DEF,2
+Tomas Araujo,DEF,4
+Diogo Dalot,DEF,5
+Goncalo Inacio,DEF,14
+Nuno Mendes,DEF,25
+Bruno Fernandes,MID,8
+Bernardo Silva,MID,10
+Joao Neves,MID,15
+Vitinha,MID,23
+Ruben Neves,MID,21
+Matheus Nunes,MID,6
+Cristiano Ronaldo,ATT,7
+Rafael Leao,ATT,17
+Goncalo Ramos,ATT,9
+England
+Dean Henderson,GK,1
+Jordan Pickford,GK,13
+James Trafford,GK,23
+Reece James,DEF,2
+Marc Guehi,DEF,6
+John Stones,DEF,5
+Ezri Konsa,DEF,14
+Dan Burn,DEF,3
+Tino Livramento,DEF,12
+Jude Bellingham,MID,10
+Declan Rice,MID,4
+Elliot Anderson,MID,8
+Eberechi Eze,MID,15
+Morgan Rogers,MID,20
+Kobbie Mainoo,MID,21
+Harry Kane,ATT,9
+Bukayo Saka,ATT,7
+Anthony Gordon,ATT,11
+Netherlands
+Bart Verbruggen,GK,1
+Mark Flekken,GK,23
+Nick Olij,GK,13
+Virgil van Dijk,DEF,4
+Denzel Dumfries,DEF,22
+Jurrien Timber,DEF,2
+Micky van de Ven,DEF,5
+Nathan Ake,DEF,6
+Jeremie Frimpong,DEF,12
+Frenkie de Jong,MID,21
+Tijjani Reijnders,MID,14
+Ryan Gravenberch,MID,8
+Xavi Simons,MID,10
+Teun Koopmeiners,MID,20
+Joey Veerman,MID,16
+Cody Gakpo,ATT,11
+Donyell Malen,ATT,18
+Memphis Depay,ATT,10
+Belgium
+Koen Casteels,GK,1
+Senne Lammens,GK,12
+Maarten Vandevoordt,GK,13
+Timothy Castagne,DEF,21
+Maxim De Cuyper,DEF,5
+Zeno Debast,DEF,2
+Wout Faes,DEF,4
+Arthur Theate,DEF,3
+Brandon Mechele,DEF,15
+Kevin De Bruyne,MID,7
+Youri Tielemans,MID,8
+Hans Vanaken,MID,20
+Jeremy Doku,MID,11
+Nicolas Raskin,MID,6
+Romeo Lavia,MID,18
+Romelu Lukaku,ATT,10
+Leandro Trossard,ATT,9
+Charles De Ketelaere,ATT,17
+Croatia
+Dominik Livakovic,GK,1
+Ivica Ivusic,GK,12
+Josip Stanisic,DEF,2
+Marin Pongracic,DEF,3
+Josko Gvardiol,DEF,4
+Duje Caleta-Car,DEF,5
+Josip Sutalo,DEF,6
+Borna Sosa,DEF,19
+Luka Modric,MID,10
+Mateo Kovacic,MID,8
+Mario Pasalic,MID,15
+Petar Sucic,MID,21
+Martin Baturina,MID,16
+Nikola Vlasic,MID,13
+Andrej Kramaric,ATT,9
+Ante Budimir,ATT,17
+Ivan Perisic,ATT,14
+Marco Pasalic,ATT,7
+
+Italy
+Gianluigi Donnarumma,GK,1
+Alex Meret,GK,12
+Guglielmo Vicario,GK,13
+Alessandro Bastoni,DEF,23
+Giovanni Di Lorenzo,DEF,2
+Federico Dimarco,DEF,3
+Riccardo Calafiori,DEF,5
+Alessandro Buongiorno,DEF,4
+Andrea Cambiaso,DEF,20
+Nicolo Barella,MID,18
+Sandro Tonali,MID,8
+Davide Frattesi,MID,16
+Lorenzo Pellegrini,MID,10
+Samuele Ricci,MID,6
+Manuel Locatelli,MID,5
+Mateo Retegui,ATT,9
+Moise Kean,ATT,11
+Giacomo Raspadori,ATT,10
+
+Uruguay
+Sergio Rochet,GK,1
+Fernando Muslera,GK,12
+Santiago Mele,GK,23
+Ronald Araujo,DEF,4
+Jose Maria Gimenez,DEF,2
+Mathias Olivera,DEF,16
+Guillermo Varela,DEF,13
+Santiago Bueno,DEF,3
+Sebastian Caceres,DEF,24
+Federico Valverde,MID,8
+Rodrigo Bentancur,MID,6
+Manuel Ugarte,MID,5
+Nicolas De La Cruz,MID,7
+Giorgian De Arrascaeta,MID,10
+Maximiliano Araujo,MID,20
+Darwin Nunez,ATT,9
+Facundo Pellistri,ATT,11
+Brian Rodriguez,ATT,18
+
+Japan
+Zion Suzuki,GK,1
+Keisuke Osako,GK,12
+Taishi Brandon Nozawa,GK,23
+Takehiro Tomiyasu,DEF,16
+Ko Itakura,DEF,4
+Hiroki Ito,DEF,5
+Yukinari Sugawara,DEF,2
+Shogo Taniguchi,DEF,3
+Yuta Nakayama,DEF,19
+Wataru Endo,MID,6
+Hidemasa Morita,MID,5
+Ao Tanaka,MID,17
+Daichi Kamada,MID,15
+Takefusa Kubo,MID,20
+Kaoru Mitoma,MID,7
+Ritsu Doan,ATT,10
+Ayase Ueda,ATT,9
+Takumi Minamino,ATT,8
+
+South Korea
+Jo Hyeon-woo,GK,21
+Kim Seung-gyu,GK,1
+Song Bum-keun,GK,12
+Kim Min-jae,DEF,4
+Kim Young-gwon,DEF,19
+Seol Young-woo,DEF,2
+Lee Myung-jae,DEF,3
+Kwon Kyung-won,DEF,5
+Kim Moon-hwan,DEF,15
+Hwang In-beom,MID,6
+Lee Kang-in,MID,18
+Jung Woo-young,MID,8
+Park Yong-woo,MID,5
+Hong Hyun-seok,MID,14
+Paik Seung-ho,MID,10
+Son Heung-min,ATT,7
+Hwang Hee-chan,ATT,11
+Cho Gue-sung,ATT,9
+
+Mexico
+Luis Malagon,GK,1
+Guillermo Ochoa,GK,13
+Raul Rangel,GK,12
+Johan Vasquez,DEF,5
+Cesar Montes,DEF,3
+Jorge Sanchez,DEF,2
+Jesus Gallardo,DEF,23
+Israel Reyes,DEF,15
+Jesus Orozco,DEF,4
+Edson Alvarez,MID,4
+Luis Chavez,MID,24
+Erick Sanchez,MID,14
+Marcel Ruiz,MID,6
+Orbelin Pineda,MID,17
+Carlos Rodriguez,MID,8
+Santiago Gimenez,ATT,11
+Raul Jimenez,ATT,9
+Hirving Lozano,ATT,22
+
+USA
+Matt Turner,GK,1
+Matt Freese,GK,12
+Patrick Schulte,GK,23
+Chris Richards,DEF,3
+Antonee Robinson,DEF,5
+Tim Ream,DEF,13
+Joe Scally,DEF,2
+Miles Robinson,DEF,4
+Cameron Carter-Vickers,DEF,20
+Weston McKennie,MID,8
+Tyler Adams,MID,4
+Yunus Musah,MID,6
+Johnny Cardoso,MID,15
+Gio Reyna,MID,7
+Brenden Aaronson,MID,11
+Christian Pulisic,ATT,10
+Tim Weah,ATT,21
+Folarin Balogun,ATT,9
+
+Canada
+Maxime Crepeau,GK,1
+Dayne St. Clair,GK,16
+James Pantemis,GK,18
+Alphonso Davies,DEF,19
+Alistair Johnston,DEF,2
+Moise Bombito,DEF,15
+Derek Cornelius,DEF,13
+Luc de Fougerolles,DEF,4
+Richie Laryea,DEF,22
+Stephen Eustaquio,MID,7
+Ismael Kone,MID,8
+Jonathan Osorio,MID,21
+Ali Ahmed,MID,14
+Jacob Shaffelburg,MID,14
+Samuel Piette,MID,6
+Jonathan David,ATT,10
+Cyle Larin,ATT,9
+Promise David,ATT,17
+Morocco
+Yassine Bounou,GK,1
+Munir El Kajoui,GK,12
+Mehdi Benabid,GK,22
+Achraf Hakimi,DEF,2
+Noussair Mazraoui,DEF,3
+Nayef Aguerd,DEF,5
+Romain Saiss,DEF,6
+Chadi Riad,DEF,4
+Yahia Attiat-Allah,DEF,15
+Sofyan Amrabat,MID,4
+Azzedine Ounahi,MID,8
+Bilal El Khannouss,MID,23
+Amine Harit,MID,10
+Ismael Saibari,MID,11
+Selim Amallah,MID,15
+Youssef En-Nesyri,ATT,19
+Brahim Diaz,ATT,21
+Abde Ezzalzouli,ATT,16
+
+Senegal
+Edouard Mendy,GK,16
+Seny Dieng,GK,1
+Mory Diaw,GK,30
+Kalidou Koulibaly,DEF,3
+Moussa Niakhate,DEF,19
+Ismail Jakobs,DEF,14
+Youssouf Sabaly,DEF,21
+Abdou Diallo,DEF,22
+Formose Mendy,DEF,2
+Idrissa Gueye,MID,5
+Pape Matar Sarr,MID,17
+Lamine Camara,MID,8
+Nampalys Mendy,MID,6
+Habib Diarra,MID,15
+Path? Ciss,MID,26
+Sadio Mane,ATT,10
+Ismaila Sarr,ATT,18
+Nicolas Jackson,ATT,9
+
+Ghana
+Lawrence Ati-Zigi,GK,1
+Joseph Wollacott,GK,12
+Richard Ofori,GK,16
+Mohammed Salisu,DEF,4
+Alexander Djiku,DEF,23
+Gideon Mensah,DEF,14
+Alidu Seidu,DEF,2
+Daniel Amartey,DEF,18
+Tariq Lamptey,DEF,3
+Thomas Partey,MID,5
+Mohammed Kudus,MID,10
+Salis Abdul Samed,MID,21
+Elisha Owusu,MID,6
+Abdul Fatawu,MID,7
+Ibrahim Sulemana,MID,20
+Jordan Ayew,ATT,9
+Antoine Semenyo,ATT,19
+Inaki Williams,ATT,9
+
+Egypt
+Mohamed El Shenawy,GK,1
+Mohamed Abou Gabal,GK,23
+Mostafa Shobeir,GK,31
+Mohamed Abdelmonem,DEF,2
+Yasser Ibrahim,DEF,6
+Ahmed Hegazi,DEF,5
+Mohamed Hamdy,DEF,12
+Omar Kamal,DEF,3
+Akhmed Fatouh,DEF,13
+Mohamed Elneny,MID,17
+Hamdy Fathy,MID,8
+Marwan Attia,MID,13
+Emam Ashour,MID,22
+Zizo,MID,25
+Ahmed Sayed,MID,14
+Mohamed Salah,ATT,10
+Omar Marmoush,ATT,7
+Mostafa Mohamed,ATT,11
+
+Australia
+Mathew Ryan,GK,1
+Joe Gauci,GK,12
+Paul Izzo,GK,18
+Harry Souttar,DEF,19
+Kye Rowles,DEF,4
+Milos Degenek,DEF,2
+Aziz Behich,DEF,16
+Thomas Deng,DEF,21
+Nathaniel Atkinson,DEF,3
+Jackson Irvine,MID,22
+Riley McGree,MID,14
+Ajdin Hrustic,MID,10
+Connor Metcalfe,MID,17
+Keanu Baccus,MID,26
+Aiden O'Neill,MID,13
+Mitchell Duke,ATT,15
+Bruno Fornaroli,ATT,9
+Martin Boyle,ATT,6
+
+Iran
+Alireza Beiranvand,GK,1
+Payam Niazmand,GK,12
+Amir Abedzadeh,GK,22
+Morteza Pouraliganji,DEF,8
+Shoja Khalilzadeh,DEF,3
+Milad Mohammadi,DEF,5
+Sadegh Moharrami,DEF,2
+Hossein Kanaanizadegan,DEF,13
+Omid Noorafkan,DEF,18
+Saeid Ezatolahi,MID,6
+Ahmad Nourollahi,MID,21
+Mehdi Ghayedi,MID,10
+Ali Gholizadeh,MID,11
+Saman Ghoddos,MID,14
+Mohammad Mohebi,MID,16
+Mehdi Taremi,ATT,9
+Sardar Azmoun,ATT,20
+Allahyar Sayyadmanesh,ATT,7
+
+Saudi Arabia
+Mohammed Al-Owais,GK,21
+Nawaf Al-Aqidi,GK,1
+Raghad Najjar,GK,22
+Ali Al-Bulaihi,DEF,5
+Hassan Tambakti,DEF,17
+Abdullah Madu,DEF,3
+Yasser Al-Shahrani,DEF,13
+Sultan Al-Ghannam,DEF,2
+Mohammed Al-Breik,DEF,6
+Salman Al-Faraj,MID,7
+Mohamed Kanno,MID,23
+Abdulrahman Ghareeb,MID,29
+Abdullah Otayf,MID,14
+Abdulrahman Al-Aboud,MID,20
+Nasser Al-Dawsari,MID,16
+Salem Al-Dawsari,ATT,10
+Firas Al-Buraikan,ATT,9
+Saleh Al-Shehri,ATT,11
+Denmark
+Kasper Schmeichel,GK,1
+Mads Hermansen,GK,16
+Frederik Ronnow,GK,22
+Andreas Christensen,DEF,6
+Joachim Andersen,DEF,2
+Simon Kjaer,DEF,4
+Joakim Maehle,DEF,5
+Rasmus Kristensen,DEF,13
+Victor Nelsson,DEF,3
+Christian Eriksen,MID,10
+Pierre-Emile Hojbjerg,MID,23
+Morten Hjulmand,MID,21
+Thomas Delaney,MID,8
+Mathias Jensen,MID,7
+Christian Norgaard,MID,15
+Rasmus Hojlund,ATT,9
+Andreas Skov Olsen,ATT,11
+Jonas Wind,ATT,19
+
+Switzerland
+Yann Sommer,GK,1
+Gregor Kobel,GK,12
+Yvon Mvogo,GK,21
+Manuel Akanji,DEF,5
+Nico Elvedi,DEF,4
+Ricardo Rodriguez,DEF,13
+Silvan Widmer,DEF,3
+Fabian Schar,DEF,22
+Eray Comert,DEF,2
+Granit Xhaka,MID,10
+Remo Freuler,MID,8
+Denis Zakaria,MID,6
+Michel Aebischer,MID,20
+Djibril Sow,MID,15
+Fabian Rieder,MID,16
+Breel Embolo,ATT,7
+Zeki Amdouni,ATT,9
+Ruben Vargas,ATT,17
+
+Poland
+Wojciech Szczesny,GK,1
+Lukasz Skorupski,GK,12
+Marcin Bulka,GK,22
+Jan Bednarek,DEF,5
+Jakub Kiwior,DEF,14
+Bartosz Bereszynski,DEF,18
+Matty Cash,DEF,2
+Pawel Dawidowicz,DEF,3
+Tymoteusz Puchacz,DEF,15
+Piotr Zielinski,MID,10
+Jakub Moder,MID,8
+Sebastian Szymanski,MID,20
+Bartosz Slisz,MID,99
+Kacper Urbanski,MID,17
+Damian Szymanski,MID,4
+Robert Lewandowski,ATT,9
+Arkadiusz Milik,ATT,7
+Karol Swiderski,ATT,11
+
+Serbia
+Predrag Rajkovic,GK,1
+Vanja Milinkovic-Savic,GK,12
+Djordje Petrovic,GK,23
+Nikola Milenkovic,DEF,4
+Strahinja Pavlovic,DEF,2
+Milos Veljkovic,DEF,13
+Filip Mladenovic,DEF,3
+Nemanja Gudelj,DEF,6
+Srdjan Babic,DEF,15
+Sergej Milinkovic-Savic,MID,20
+Dusan Tadic,MID,10
+Nemanja Maksimovic,MID,5
+Sasa Lukic,MID,16
+Ivan Ilic,MID,17
+Lazar Samardzic,MID,19
+Aleksandar Mitrovic,ATT,9
+Dusan Vlahovic,ATT,7
+Luka Jovic,ATT,11
+
+Wales
+Danny Ward,GK,1
+Wayne Hennessey,GK,12
+Adam Davies,GK,21
+Ben Davies,DEF,4
+Chris Mepham,DEF,5
+Neco Williams,DEF,3
+Connor Roberts,DEF,14
+Joe Rodon,DEF,6
+Ethan Ampadu,DEF,15
+Aaron Ramsey,MID,10
+Harry Wilson,MID,8
+Jordan James,MID,17
+David Brooks,MID,7
+Joe Morrell,MID,16
+Josh Sheehan,MID,22
+Brennan Johnson,ATT,9
+Kieffer Moore,ATT,13
+Daniel James,ATT,20
+
+Sweden
+Robin Olsen,GK,1
+Viktor Johansson,GK,12
+Kristoffer Nordfeldt,GK,23
+Victor Lindelof,DEF,3
+Ludwig Augustinsson,DEF,6
+Emil Krafth,DEF,2
+Isak Hien,DEF,4
+Gabriel Gudmundsson,DEF,5
+Carl Starfelt,DEF,15
+Dejan Kulusevski,MID,21
+Emil Forsberg,MID,10
+Jesper Karlstrom,MID,16
+Hugo Larsson,MID,18
+Albin Ekdal,MID,8
+Mattias Svanberg,MID,19
+Alexander Isak,ATT,9
+Viktor Gyokeres,ATT,17
+Anthony Elanga,ATT,11
+
+Norway
+Orjan Nyland,GK,1
+Egil Selvik,GK,12
+Mathias Dyngeland,GK,13
+Kristoffer Ajer,DEF,3
+Leo Ostigard,DEF,4
+Julian Ryerson,DEF,14
+Birger Meling,DEF,5
+David Moller Wolfe,DEF,17
+Andreas Hanche-Olsen,DEF,21
+Martin Odegaard,MID,10
+Sander Berge,MID,8
+Patrick Berg,MID,6
+Felix Horn Myhre,MID,2
+Oscar Bobb,MID,22
+Antonio Nusa,MID,20
+Erling Haaland,ATT,9
+Alexander Sorloth,ATT,7
+Jorgen Strand Larsen,ATT,19
+
+Colombia
+Camilo Vargas,GK,1
+David Ospina,GK,12
+Alvaro Montero,GK,22
+Davinson Sanchez,DEF,23
+Johan Mojica,DEF,17
+Daniel Munoz,DEF,21
+Yerry Mina,DEF,13
+Carlos Cuesta,DEF,2
+Jhon Lucumi,DEF,3
+James Rodriguez,MID,10
+Jefferson Lerma,MID,16
+Richard Rios,MID,6
+Mateus Uribe,MID,8
+Jorge Carrascal,MID,15
+Juan Fernando Quintero,MID,20
+Luis Diaz,ATT,7
+Jhon Duran,ATT,9
+Rafael Santos Borre,ATT,19
